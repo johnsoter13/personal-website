@@ -1,0 +1,19 @@
+.introduction {
+  display: flex;
+  text-align: center;
+  padding: 1rem;
+  background-color: #dcdcdc;
+  border: 1px solid gray;
+  border-radius: .5rem;
+
+  &--text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: .5rem;
+  }
+
+  &--image {
+    border-radius: .5rem;
+  }
+}

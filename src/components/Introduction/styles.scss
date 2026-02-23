@@ -4,16 +4,17 @@
   padding: 1rem;
   background-color: #dcdcdc;
   border: 1px solid gray;
-  border-radius: .5rem;
+  border-radius: .25rem;
 
   &--text {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: .5rem;
+    color: #1a1a1a;
   }
 
   &--image {
-    border-radius: .5rem;
+    border-radius: .25rem;
   }
 }

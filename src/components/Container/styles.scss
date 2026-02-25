@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  padding: 1rem;
+  background-color: #dcdcdc;
+  border: 1px solid gray;
+  border-radius: .25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}

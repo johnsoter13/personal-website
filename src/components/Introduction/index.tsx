@@ -1,6 +1,7 @@
 import { Box, Button } from '@mui/material';
 import profilePic from '../../assets/profile-pic.jpg';
 import resume from "../../files/resume.pdf";
+import Container from '../Container';
 
 const Introduction = () => {
   const downloadResume = () => {
@@ -11,7 +12,7 @@ const Introduction = () => {
   }
 
   return (
-    <Box component="div" className='introduction' >
+    <Container>
       <Box component="div" className='introduction__image__container'>
         <img src={profilePic} alt="Profile" />
       </Box>
@@ -23,7 +24,7 @@ const Introduction = () => {
           Download Resume
         </Button>
       </Box>
-    </Box>
+    </Container>
   )
 }
 

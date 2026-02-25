@@ -5,6 +5,9 @@ import Typography from '@mui/material/Typography';
 import CssBaseline from '@mui/material/CssBaseline';
 import useScrollTrigger from '@mui/material/useScrollTrigger';
 import Slide from '@mui/material/Slide';
+import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import { IconButton } from '@mui/material';
+import GitHubIcon from '@mui/icons-material/GitHub';
 
 interface Props {
   /**
@@ -31,6 +34,14 @@ function HideOnScroll(props: Props) {
   );
 }
 
+const handleLinkedInClick = () => {
+  window.open('https://www.linkedin.com/in/john-soter-jws13/', '_blank');
+}
+
+const handleGitHubClick = () => {
+  window.open('https://github.com/johnsoter13', '_blank');
+}
+
 export default function HideAppBar(props: Props) {
   return (
     <>
@@ -38,9 +49,13 @@ export default function HideAppBar(props: Props) {
       <HideOnScroll {...props}>
         <AppBar>
           <Toolbar>
-            <Typography variant="h6" component="div">
-              Scroll to hide App bar
-            </Typography>
+            <IconButton 
+            onClick={handleLinkedInClick} aria-label='link to Linkedin'>
+              <LinkedInIcon />
+            </IconButton>
+            <IconButton onClick={handleGitHubClick} aria-label='link to GitHub'>
+              <GitHubIcon />
+            </IconButton>
           </Toolbar>
         </AppBar>
       </HideOnScroll>

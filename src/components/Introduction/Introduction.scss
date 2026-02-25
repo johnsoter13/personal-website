@@ -1,17 +1,21 @@
 .introduction {
-  &__text_container {
+  &__text__container {
     display: flex;
     flex-direction: column;
     width: min(300px, 100%);
     flex-grow: 1;
     justify-content: center;
     align-items: center;
-    padding: 0 .5rem;
+    padding: 1rem;
     color: #1a1a1a;
 
     button {
       align-self: flex-end;
       margin-top: 3rem;
+    }
+
+    &--icon {
+      margin-right: .5rem;
     }
   }
 

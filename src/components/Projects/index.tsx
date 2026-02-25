@@ -1,4 +1,4 @@
-import { Box } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 
 import {PROJECTS} from "./constants";
 import Project from "./Project";
@@ -6,7 +6,7 @@ import Project from "./Project";
 const Projects = () => {
   return (
     <>
-      <Box component="h2">Projects</Box>
+      <Typography component="h2" variant="h3" sx={{margin: "1rem 0"}}>Projects</Typography>
       <Box component="div" className="projects__container">
         {PROJECTS.map(({name, description, githubLink, image}) => (
           <Project key={name} title={name} description={description} githubLink={githubLink} image={image} />

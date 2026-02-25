@@ -1,7 +1,8 @@
-import { Box, Button } from '@mui/material';
+import { Box, Button, Typography } from '@mui/material';
 import profilePic from '../../assets/profile-pic.jpg';
 import resume from "../../files/resume.pdf";
 import Container from '../Container';
+import DownloadIcon from '@mui/icons-material/Download';
 
 const Introduction = () => {
   const downloadResume = () => {
@@ -16,12 +17,12 @@ const Introduction = () => {
       <Box component="div" className='introduction__image__container'>
         <img src={profilePic} alt="Profile" />
       </Box>
-      <Box component="div" className='introduction__text_container'>
-        <Box component="p">
+      <Box component="div" className='introduction__text__container'>
+        <Typography variant="h4" component="p">
           Senior Frontend Engineer with 6+ years building large-scale React applications for enterprise customers. Specializes in frontend architecture, performance optimization, design systems, and cross-functional leadership.
-        </Box>
+        </Typography>
         <Button onClick={downloadResume} variant="contained" color="primary">
-          Download Resume
+          <DownloadIcon className='introduction__text__container--icon'/> Download Resume
         </Button>
       </Box>
     </Container>

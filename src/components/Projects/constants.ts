@@ -6,7 +6,7 @@ import momentumDesignImage from "../../assets/momentum-design.svg";
 export const PROJECTS = [
   {
     name: "What 2 Watch",
-    description: "Personal project used to find movies to watch based on your streaming services and genre preferences.",
+    description: "Phone app used to find movies to watch based on your streaming services and genre preferences.",
     githubLink: "https://github.com/johnsoter13/what2watch",
     image: what2WatchImage
   },

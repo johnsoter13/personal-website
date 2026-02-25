@@ -1,9 +1,9 @@
-import { Box } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 
 const Title = () => {
   return (
     <Box component="div" className="title">
-      <h1>John Soter</h1>
+      <Typography component="h1" variant="h2">John Soter</Typography>
     </Box>
   )
 }

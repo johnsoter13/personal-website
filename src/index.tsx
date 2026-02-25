@@ -3,29 +3,19 @@ import ReactDOM from 'react-dom/client';
 import './styles/index.scss';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
-import { createTheme, ThemeProvider } from '@mui/material';
+import { CssBaseline } from '@mui/material';
+import { ThemeProvider } from "@mui/material/styles";
+import theme from './theme';
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
 
-const theme = createTheme({
-  components: {
-    MuiTypography: {
-      defaultProps: {
-        variantMapping: {
-          h1: 'h2',
-          h2: 'h3',
-        },
-      },
-    },
-  },
-});
-
 root.render(
   <React.StrictMode>
     <ThemeProvider theme={theme}>
-    <App />
+      <CssBaseline />
+      <App />
     </ThemeProvider>
   </React.StrictMode>
 );

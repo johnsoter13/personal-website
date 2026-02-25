@@ -18,7 +18,7 @@ const Introduction = () => {
         <img src={profilePic} alt="Profile" />
       </Box>
       <Box component="div" className='introduction__text__container'>
-        <Typography variant="h4" component="p">
+        <Typography variant="h4" component="p" color='text.primary'>
           Senior Frontend Engineer with 6+ years building large-scale React applications for enterprise customers. Specializes in frontend architecture, performance optimization, design systems, and cross-functional leadership.
         </Typography>
         <Button onClick={downloadResume} variant="contained" color="primary">

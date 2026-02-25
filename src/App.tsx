@@ -1,13 +1,14 @@
 import './styles/global.scss';
 import Home from './components/Home';
 import NavBar from './components/NavBar';
+import { Box } from '@mui/material';
 
 function App() {
   return (
-    <div className="App">
+    <Box className="App" sx={{backgroundColor: "background.default"}} component="div">
       <NavBar />
       <Home />
-    </div>
+    </Box>
   );
 }
 

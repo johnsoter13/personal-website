@@ -1,7 +1,7 @@
 @use './App.scss';
 @use './index.scss';
-@use '../components/Home/styles.scss' as homeStyles;
-@use '../components/Introduction/styles.scss' as introStyles;
-@use '../components/Title/styles.scss' as titleStyles;
-@use '../components/Container/styles.scss' as containerStyles;
-@use '../components/Projects/styles.scss' as projectsStyles;
+@use '../components/Home/Home.scss' as homeStyles;
+@use '../components/Introduction/Introduction.scss' as introStyles;
+@use '../components/Title/Title.scss' as titleStyles;
+@use '../components/Container/Container.scss';
+@use '../components/Projects/Projects.scss' as projectsStyles;

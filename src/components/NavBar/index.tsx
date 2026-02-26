@@ -5,7 +5,7 @@ import CssBaseline from '@mui/material/CssBaseline';
 import useScrollTrigger from '@mui/material/useScrollTrigger';
 import Slide from '@mui/material/Slide';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import { IconButton, Tooltip, useColorScheme } from '@mui/material';
+import { IconButton, Stack, Tooltip, useColorScheme } from '@mui/material';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
 import LightModeIcon from '@mui/icons-material/LightMode';
@@ -61,23 +61,29 @@ const NavBar = (props: Props) => {
       <HideOnScroll {...props}>
         <AppBar>
           <Toolbar>
-            <Tooltip title="LinkedIn">
-              <IconButton onClick={handleLinkedInClick} aria-label='link to Linkedin'>
-                <LinkedInIcon />
-              </IconButton>
-            </Tooltip>
-            <Tooltip title="GitHub">
-              <IconButton onClick={handleGitHubClick} aria-label='link to GitHub'>
-                <GitHubIcon />
-              </IconButton>
-            </Tooltip>
-            <Tooltip title={currTheme === 'dark' ? "Switch to Light Theme" : "Switch to Dark Theme"}>
-            <IconButton 
-              onClick={() => setCurrTheme(currTheme === 'dark' ? 'light' : 'dark')} aria-label='toggle theme'
-            >
-              {currTheme === 'light' ? <DarkModeIcon /> : <LightModeIcon />}
-            </IconButton>
-            </Tooltip>
+            <Stack direction="row" sx={{width: '100%', justifyContent: 'flex-end'}}>
+              <Stack direction="row" sx={{justifyContent: 'flex-end', marginRight: '1rem'}}>
+                <Tooltip title="LinkedIn">
+                  <IconButton onClick={handleLinkedInClick} aria-label='link to Linkedin'>
+                    <LinkedInIcon />
+                  </IconButton>
+                </Tooltip>
+                <Tooltip title="GitHub">
+                  <IconButton onClick={handleGitHubClick} aria-label='link to GitHub'>
+                    <GitHubIcon />
+                  </IconButton>
+                </Tooltip>
+                </Stack>
+                <Stack direction="row" sx={{justifyContent: 'flex-end'}}>
+                <Tooltip title={currTheme === 'dark' ? "Switch to Light Theme" : "Switch to Dark Theme"}>
+                <IconButton 
+                  onClick={() => setCurrTheme(currTheme === 'dark' ? 'light' : 'dark')} aria-label='toggle theme'
+                >
+                  {currTheme === 'light' ? <DarkModeIcon /> : <LightModeIcon />}
+                </IconButton>
+                </Tooltip>
+              </Stack>
+            </Stack>
           </Toolbar>
         </AppBar>
       </HideOnScroll>

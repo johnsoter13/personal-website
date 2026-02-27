@@ -1,6 +1,8 @@
 @use './index.scss';
-@use '../components/Home/Home.scss' as homeStyles;
-@use '../components/Introduction/Introduction.scss' as introStyles;
-@use '../components/Title/Title.scss' as titleStyles;
+@use '../components/HomePage/HomePage.scss';
+@use '../components/ChessPage/ChessPage.scss';
+@use '../components/Introduction/Introduction.scss';
+@use '../components/Title/Title.scss';
 @use '../components/Container/Container.scss';
-@use '../components/Projects/Projects.scss' as projectsStyles;
+@use '../components/Projects/Projects.scss';
+@use '../components/ChessData/styles.scss';

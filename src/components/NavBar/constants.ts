@@ -1,0 +1,1 @@
+export const PAGES = [{text: 'Home', path: '/'}, {text: 'Chess', path: '/chess'}];

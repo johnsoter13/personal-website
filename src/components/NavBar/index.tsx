@@ -1,14 +1,20 @@
 import React, {useEffect, useState} from 'react';
+import {
+  Link as RouterLink,
+} from 'react-router';
+
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import CssBaseline from '@mui/material/CssBaseline';
 import useScrollTrigger from '@mui/material/useScrollTrigger';
 import Slide from '@mui/material/Slide';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import { IconButton, Stack, Tooltip, useColorScheme } from '@mui/material';
+import { IconButton, Link, Stack, Tooltip, useColorScheme } from '@mui/material';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
 import LightModeIcon from '@mui/icons-material/LightMode';
+
+import {PAGES} from "./constants";
 
 interface Props {
   /**
@@ -62,6 +68,11 @@ const NavBar = (props: Props) => {
         <AppBar>
           <Toolbar>
             <Stack direction="row" sx={{width: '100%', justifyContent: 'flex-end'}}>
+              <Stack direction="row" alignItems="center" justifyContent="flex-start" flexGrow={1}>
+                {PAGES.map(({text, path}) => (
+                  <Link key={text} component={RouterLink} to={path} sx={{color: 'text.primary', marginRight: '1rem', cursor: 'pointer'}}>{text}</Link>
+                ))}
+              </Stack>
               <Stack direction="row" sx={{justifyContent: 'flex-end', marginRight: '1rem'}}>
                 <Tooltip title="LinkedIn">
                   <IconButton onClick={handleLinkedInClick} aria-label='link to Linkedin'>

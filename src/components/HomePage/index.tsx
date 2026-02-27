@@ -3,7 +3,7 @@ import Introduction from '../Introduction';
 import Title from '../Title';
 import Projects from '../Projects';
 
-const Home = () => {
+const HomePage = () => {
   return (
     <Box component="main" >
       <Title />
@@ -13,4 +13,4 @@ const Home = () => {
   )
 };
 
-export default Home;
+export default HomePage;

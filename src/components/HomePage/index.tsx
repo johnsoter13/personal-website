@@ -1,15 +1,15 @@
-import { Box } from '@mui/material';
 import Introduction from '../Introduction';
 import Title from '../Title';
 import Projects from '../Projects';
+import Page from '../Page';
 
 const HomePage = () => {
   return (
-    <Box component="main" >
+    <Page>
       <Title />
       <Introduction />
       <Projects />
-    </Box>
+    </Page>
   )
 };
 

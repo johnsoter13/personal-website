@@ -4,6 +4,7 @@ import NavBar from './components/NavBar';
 import { Box } from '@mui/material';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ChessPage from './components/ChessPage';
+import GolfPage from './components/GolfPage';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Routes>
           <Route index element={<HomePage />} />
           <Route path="/chess" element={<ChessPage />} />
+          <Route path="/golf" element={<GolfPage />} />
         </Routes>
       </Box>
     </BrowserRouter>

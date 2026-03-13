@@ -1,1 +1,1 @@
-export const PAGES = [{text: 'Home', path: '/'}, {text: 'Chess', path: '/chess'}];
+export const PAGES = [{text: 'Home', path: '/'}, {text: 'Chess', path: '/chess'}, {text: 'Golf', path: '/golf'}];

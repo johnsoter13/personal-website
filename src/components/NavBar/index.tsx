@@ -68,7 +68,7 @@ const NavBar = (props: Props) => {
         <AppBar>
           <Toolbar>
             <Stack direction="row" sx={{width: '100%', justifyContent: 'flex-end'}}>
-              <Stack direction="row" alignItems="center" justifyContent="flex-start" flexGrow={1}>
+              <Stack direction="row" alignItems="center" justifyContent="flex-start" flexGrow={1} gap={2}>
                 {PAGES.map(({text, path}) => (
                   <Link key={text} component={RouterLink} to={path} sx={{color: 'text.primary', marginRight: '1rem', cursor: 'pointer'}}>{text}</Link>
                 ))}
